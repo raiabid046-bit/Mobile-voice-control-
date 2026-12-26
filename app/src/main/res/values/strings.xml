@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Voice Mobile Control</string>
+    <string name="accessibility_service_description">یہ سروس آپ کی آواز کے حکم پر اسکرین اسکرول کرنے اور ایپس کو کنٹرول کرنے کے لیے استعمال ہوتی ہے۔</string>
+</resources>
